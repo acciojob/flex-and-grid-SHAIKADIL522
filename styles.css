@@ -1,1 +1,88 @@
-/*  your css code here. If applicable */
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  background-color: #fff;
+}
+
+/* Criterion 1: wrapper is grid */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+.card-number {
+  font-size: 1.8rem;
+  margin: 0 0 12px;
+}
+
+/* Criteria 2 and 3 */
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 340px;
+  padding: 16px;
+  box-sizing: border-box;
+  color: #fff;
+  border: 10px solid #ccc;
+  background-color: #fafafa;
+  border-radius: 16px;
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.25);
+  background-size: cover;
+  background-position: center;
+}
+
+/* Swap the gradients for url(...) images if you have them */
+.card-1 {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.8)),
+    linear-gradient(135deg, #1b2735, #090a0f);
+}
+.card-2 {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.85)),
+    linear-gradient(135deg, #485563, #29323c);
+}
+.card-3 {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.85)),
+    linear-gradient(135deg, #0f2027, #2c5364);
+}
+
+.card-date {
+  align-self: flex-end;
+  font-size: 0.7rem;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+/* Criterion 4 */
+.card h1 {
+  font-size: 1.5em;
+  margin: 0;
+}
+
+/* Criterion 5 */
+.card p {
+  font-size: 0.75em;
+  margin: 0;
+}
+
+.card-tag {
+  font-size: 0.65rem;
+  background-color: rgba(255, 255, 255, 0.35);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .cards-container {
+    grid-template-columns: 1fr;
+  }
+}
